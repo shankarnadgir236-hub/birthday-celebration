@@ -147,10 +147,8 @@ export const HeroSection = () => {
 
         <div className="mt-2 xs:mt-4 sm:mt-6">
           <div className="h-px w-20 bg-[#9C7A3F]" />
-          <p className="hero-body mt-3 xs:mt-4 sm:mt-6 max-w-sm sm:max-w-sm text-base xs:text-lg sm:text-base leading-[1.65] text-[#2c2c26]">
-            ನನ್ನ ಪ್ರೀತಿಯ ಗುಬ್ಬಿ, ಸಹನಾರವರಿಗೆ ೨೫ ನೇ ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ಧಿಕ ಶುಭಾಶಯಗಳು.
-ನಿನ್ನ ದಿನ ಪ್ರೀತಿ, ನಗು ಮತ್ತು ಸಂತೋಷದಿಂದ ತುಂಬಿರಲಿ. ಈ ಹೊಸ ವರ್ಷ ನಿನ್ನ ಜೀವನದಲ್ಲಿ ಕೊನೆಯಿಲ್ಲದ ಖುಷಿ ಮತ್ತು ಮರೆಯಲಾಗದ ಸುಂದರ ನೆನಪುಗಳನ್ನು ತರಲಿ. ❤️
-          </p>
+          <p className="hero-body mt-3 xs:mt-4 sm:mt-6 max-w-sm sm:max-w-sm text-base xs:text-lg sm:text-base leading-[1.65] text-[#2c2c26]">ನನ್ನ ಪ್ರೀತಿಯ ಗುಬ್ಬಿ, ಸಹನಾರವರಿಗೆ ೨೫ ನೇ ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ಧಿಕ ಶುಭಾಶಯಗಳು.
+ನಿನ್ನ ದಿನ ಪ್ರೀತಿ, ನಗು ಮತ್ತು ಸಂತೋಷದಿಂದ ತುಂಬಿರಲಿ. ಈ ಹೊಸ ವರ್ಷ ನಿನ್ನ ಜೀವನದಲ್ಲಿ ಕೊನೆಯಿಲ್ಲದ ಖುಷಿ ಮತ್ತು ಮರೆಯಲಾಗದ ಸುಂದರ ನೆನಪುಗಳನ್ನು ತರಲಿ. ❤️</p>
         </div>
       </div>
 
